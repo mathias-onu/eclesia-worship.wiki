@@ -2,7 +2,7 @@
 
 ## Database
 Song model:
-```json
+```
 Song: {
   title: string,
   createdAt: Date,
@@ -12,7 +12,7 @@ Song: {
 }
 ```
 Playlist model:
-```json
+```
 Playlist {
   title: string,
   createdAt: Date,
